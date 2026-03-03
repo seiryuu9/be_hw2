@@ -44,3 +44,11 @@
 
 ## sac
 ![sac](screenshots/sac.png)
+
+# Screenshoty z ulohy
+
+## rest api
+![time_restapi](screenshots/time_restapi.png)
+
+## rpc
+![time_rpc](screenshots/time_rpc.png)
